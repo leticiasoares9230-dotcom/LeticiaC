@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<form action="reservahotel.php" method="post">
+<label for="nome">Nome completo</label><br/>
+      <input type="text" id="nome" name="nome" required maxlength="120" placeholder="Seu nome" />
+    </div>
+
+    <div>
+      <label for="hospedes">Número de hóspedes</label><br/>
+      <input type="number" id="hospedes" name="hospedes" required min="1" step="1" placeholder="Ex.: 2" />
+      <div class="hint">Mínimo: 1</div>
+    </div>
+
+    <div>
+      <label for="checkin">Check-in</label><br/>
+      <input type="date" id="checkin" name="checkin" required />
+    </div>
+
+    <div>
+      <label for="checkout">Check-out</label><br/>
+      <input type="date" id="checkout" name="checkout" required />
+      <div class="hint">O check-in não pode ser superior ao check-out.</div>
+    </div>
+
+    <button type="submit">Enviar reserva</button>
+  </form>
+</body>
+</html>

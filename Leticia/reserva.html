@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html   lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Reserva de Hotel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 2rem; }
+    form { max-width: 420px; display: grid; gap: 1rem; }
+    label { font-weight: 600; }
+    input, button { padding: .6rem .8rem; font-size: 1rem; }
+    .hint { font-size: .9rem; color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Reserva de Hotel</h1>
+
+  <form action="processa_reserva.php" method="post" novalidate>
+    <div>
+      <label for="nome">Nome completo</label><br/>
+      <input type="text" id="nome" name="nome" required maxlength="120" placeholder="Seu nome" />
+    </div>
+
+    <div>
+      <label for="hospedes">Número de hóspedes</label><br/>
+      <input type="number" id="hospedes" name="hospedes" required min="1" step="1" placeholder="Ex.: 2" />
+      <div class="hint">Mínimo: 1</div>
+    </div>
+
+    <div>
+      <label for="checkin">Check-in</label><br/>
+      <input type="date" id="checkin" name="checkin" required />
+    </div>
+
+    <div>
+      <label for="checkout">Check-out</label><br/>
+      <input type="date" id="checkout" name="checkout" required />
+
+
+    </div>
+
+    <button type="submit">Enviar reserva</button>
+  </form>
+</body>
+</html>
